@@ -1,0 +1,160 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #000000, #1a1a1a);
+  color: white;
+  padding: 20px;
+  transition: transform 0.4s ease-in-out;
+  box-shadow: 4px 0 15px rgba(0,0,0,0.3);
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  padding-bottom: 15px;
+}
+
+.logo-container img {
+  width: 180px;
+}
+
+/* ===== Nav Links ===== */
+.nav-link {
+  color: white !important;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link:hover {
+  background: #70e000;
+  color: black !important;
+  transform: translateX(5px);
+}
+
+.active-link {
+  background-color: #70e000 !important;
+  color: white !important;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+}
+.logout-btn:hover{
+    background-color: red;
+    color: white !important;
+}
+
+/* ===== Content ===== */
+.content {
+  flex: 1;
+  padding: 30px;
+  transition: margin-left 0.3s ease;
+}
+
+/* ===== Mobile Header ===== */
+.mobile-header {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: black;
+  padding: 10px 15px;
+  z-index: 1000;
+}
+
+.mobile-header button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+
+  .sidebar {
+    position: fixed;
+    height: 100%;
+    transform: translateX(-100%);
+    z-index: 999;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .content {
+    margin-top: 60px;
+  }
+  .logo-container{
+    margin-top: 60px;
+  }
+}
+
+
+.mobile-header {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background: black;
+    z-index: 1000;
+  }
+
+  /* Button Left */
+  .menu-btn {
+    position: absolute;
+    left: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+  }
+
+  /* Logo Center */
+  .mobile-logo img {
+    height: 40px;
+  }
+
+}
+.mobile-logo {
+  transition: all 0.4s ease;
+}
+
+.hide-logo {
+  opacity: 0;
+  transform: translateY(-20px);
+}

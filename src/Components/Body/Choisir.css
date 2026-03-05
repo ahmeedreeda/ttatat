@@ -1,0 +1,42 @@
+.choisir-section {
+  background-color: #f4f6f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.choisir-section .section-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.points-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.point-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  width: 200px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.point-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.point-card .icon {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+.point-card p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
